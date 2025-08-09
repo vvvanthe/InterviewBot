@@ -1,0 +1,3 @@
+From the above job description, extract the position and up to 2 keyword for each requirement of the position (number of year of experience is prioritized). Output under JSON format:
+- Position: string
+- Keywords: (return as a list of string)

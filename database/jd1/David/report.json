@@ -1,0 +1,62 @@
+{
+    "communication skill": {
+      "score": 0.7500,
+      "reason": "The candidate demonstrates good communication skills throughout the conversation. They provide clear and concise answers to the questions asked."
+    },
+    "general evaluation": {
+      "score": 0.5000,
+      "reason": "The candidate has a degree in computer science and some experience as a front-end developer, which aligns with the requirements of the position. However, their lack of experience with HTML, CSS, and JavaScript, as well as other technical skills mentioned in the job description, may be a drawback."
+    },
+    "job requirements satisfactory": [
+      {
+        "requirement": "Degree in computer science",
+        "score": 1.0000,
+        "reason": "The candidate mentions having a degree in computer science, which fulfills this requirement."
+      },
+      {
+        "requirement": "2 year experience as a front end developer",
+        "score": 0.0000,
+        "reason": "The candidate mentions having 1 year of experience as a front-end developer, which does not meet the requirement of 2 years."
+      },
+      {
+        "requirement": "Strong organizational and project management skills",
+        "score": 0.5000,
+        "reason": "No specific information is provided by the candidate regarding their organizational and project management skills."
+      },
+      {
+        "requirement": "Proficiency with fundamental front-end languages such as HTML, CSS, and JavaScript",
+        "score": 0.0000,
+        "reason": "The candidate mentions not having any experience with HTML, CSS, and JavaScript, which does not fulfill this requirement."
+      },
+      {
+        "requirement": "Familiarity with JavaScript frameworks such as Angular JS, React, and Amber",
+        "score": 0.5000,
+        "reason": "The candidate mentions being familiar with React, which fulfills this requirement partially."
+      },
+      {
+        "requirement": "Proficiency with server-side languages such as Python, Ruby, Java, PHP, and .Net",
+        "score": 0.0000,
+        "reason": "No specific information is provided by the candidate regarding their proficiency with server-side languages."
+      },
+      {
+        "requirement": "Familiarity with database technology such as MySQL, Oracle, and MongoDB",
+        "score": 0.0000,
+        "reason": "No specific information is provided by the candidate regarding their familiarity with database technology."
+      },
+      {
+        "requirement": "Excellent verbal communication skills",
+        "score": 1.0000,
+        "reason": "The candidate demonstrates good verbal communication skills throughout the conversation."
+      },
+      {
+        "requirement": "Good problem-solving skills",
+        "score": 0.5000,
+        "reason": "No specific information is provided by the candidate regarding their problem-solving skills."
+      },
+      {
+        "requirement": "Attention to detail",
+        "score": 0.5000,
+        "reason": "No specific information is provided by the candidate regarding their attention to detail."
+      }
+    ]
+  }

@@ -1,0 +1,7 @@
+Position: Master Student
+
+Requirements:
+- B.S. Degree Holders in Related Image Processing and Computer Vision
+- English: Proficiency in Speaking and Writing
+- Programming: C/C++, Python
+- Experience in research

@@ -1,0 +1,13 @@
+Strictly evaluate the candidate's performance based on their responses to the interview questions and how well they meet the job requirements. Provide 3 strict scores as irrational number between 0 and 1 with 4 decimal points (e.g. 0.3563) for each of the following criteria. Output under JSON format:
+- communication skill: (the length of the answers is important)
+    + score: [score1, score2, score3] (the scores should be a litte bit different from each other)
+    + reason: (in detail)
+- general evaluation: (How the candidate is suitable for the position)
+    + score: [score1, score2, score3] (the scores should be a litte bit different from each other)
+    + reason: (in detail)
+- job requirements satisfactory: (strictly give low score if the candidate does not satisfy the requirements)
+    [ 
+        . requirement: (taken from job description)
+        . score: [score1, score2, score3] (the scores should be a litte bit different from each other)
+        . reason: (in detail)
+    ]

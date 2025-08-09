@@ -1,0 +1,13 @@
+Position: Front end developer
+
+Requirements:
+  - Degree in computer science.
+  - 2 year experience as a front end developer
+  - Strong organizational and project management skills.
+  - Proficiency with fundamental front-end languages such as HTML, CSS, and JavaScript.
+  - Familiarity with JavaScript frameworks such as Angular JS, React, and Amber.
+  - Proficiency with server-side languages such as Python, Ruby, Java, PHP, and .Net.
+  - Familiarity with database technology such as MySQL, Oracle, and MongoDB.
+  - Excellent verbal communication skills.
+  - Good problem-solving skills.
+  - Attention to detail.

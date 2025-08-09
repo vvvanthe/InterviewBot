@@ -1,0 +1,15 @@
+/FE/.DS_Store
+/FE/node_modules
+/build
+/FE/.svelte-kit
+/FE/package
+.env
+.idea
+.env.*
+/FE/!.env.example
+/FE/.vercel
+.output
+/FE/vite.config.js.timestamp-*
+/FE/vite.config.ts.timestamp-*
+__pycache__
+clean-pilot-403004-b6f621d05418.json

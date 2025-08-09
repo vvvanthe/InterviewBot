@@ -1,0 +1,12 @@
+Position: Machine Learning Engineer
+
+Requirements:
+  - Bachelor's or higher degree in Computer Science, Data Science, or a related field.
+  - At least 1 year experience 
+  - Proven experience in machine learning model development and deployment.
+  - Proficiency in programming languages such as Python or R.
+  - Strong understanding of machine learning frameworks (e.g., TensorFlow, PyTorch).
+  - Experience with data preprocessing, feature engineering, and model evaluation.
+  - Knowledge of deep learning and neural networks is a plus.
+  - Excellent problem-solving skills and the ability to work in a collaborative team environment.
+  - Strong communication skills to convey complex technical concepts to non-technical stakeholders.
